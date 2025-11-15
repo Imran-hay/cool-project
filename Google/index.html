@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forge Fitness - Shape Your Strength</title>
+    <!-- Web Awesome Kit -->
+    <script src="https://kit.webawesome.com/246cc8bb534b427a.js" crossorigin="anonymous"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="main-nav container">
+            <a href="#hero" class="logo">
+                <!-- Custom SVG Logo -->
+                <svg class="header-text" width="50" height="50" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="currentColor" stroke="currentColor" stroke-width="0.5" stroke-linejoin="round"/>
+                </svg>
+                <span class="header-text">Forge Fitness</span>
+            </a>
+            <ul>
+                <li class="header-text"><a href="#about">About</a></li>
+                <li class="header-text"><a href="#classes">Classes</a></li>
+                <li class="header-text"><a href="#pricing">Pricing</a></li>
+                <li class="header-text"><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Shape Your Strength.</h1>
+                <h1 class="hero-title-stroke">Forge Your Future.</h1>
+                <p class="hero-subtitle">Unlock your potential with our state-of-the-art facilities and expert trainers.</p>
+                <wa-button href="#pricing" size="large">
+                    Get Started <wa-icon name="arrow-right-alt"></wa-icon>
+                </wa-button>
+            </div>
+            <div class="hero-image">
+                 <img src="./img/gym1.jpg" alt="Person working out in a modern gym">
+            </div>
+        </section>
+
+        <section id="about" class="container">
+            <wa-grid columns="2" gap="5">
+                <div class="about-content">
+                    <h2>More Than a Gym.</h2>
+                    <p>We are a community dedicated to helping you achieve your fitness goals. Our philosophy is built on three pillars: strength, community, and perseverance. We believe in pushing limits, celebrating progress, and supporting each other every step of the way.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=2400" alt="Group of people in a fitness class">
+                </div>
+            </wa-grid>
+        </section>
+
+        <section id="classes" class="container">
+            <h2 class="section-title">Explore Our Programs</h2>
+            <div class="wa-grid-3">
+                <wa-card class="program-card">
+                    <img slot="media" src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?q=80&w=2400" alt="Strength Training"/>
+                    <h3>Strength Training</h3>
+                    <p>Build muscle and increase power with our comprehensive strength programs.</p>
+                    <wa-button slot="footer" variant="text">Learn More</wa-button>
+                </wa-card>
+                <wa-card class="program-card">
+                    <img slot="media" src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=2400" alt="Yoga Class"/>
+                    <h3>Yoga & Flexibility</h3>
+                    <p>Improve balance, flexibility, and mindfulness in our serene yoga classes.</p>
+                    <wa-button slot="footer" variant="text">Learn More</wa-button>
+                </wa-card>
+                <wa-card class="program-card">
+                    <img slot="media" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2400" alt="Cardio & HIIT"/>
+                    <h3>Cardio & HIIT</h3>
+                    <p>Get your heart pumping and burn calories in our cardio sessions.</p>
+                    <wa-button slot="footer" variant="text">Learn More</wa-button>
+                </wa-card>
+            </div>
+        </section>
+        
+        <section id="pricing" class="container">
+            <h2 class="section-title">Membership Plans</h2>
+             <div class="wa-grid-3">
+                <wa-card class="pricing-card">
+                    <h3 class="header-text">Basic</h3>
+                    <div class="price"><sup class="header-text">$</sup class="header-text">29<sub class="header-text">/mo</sub></div>
+                    <ul>
+                        <li class="header-text"><wa-icon name="check"></wa-icon> Full Gym Access</li>
+                        <li class="header-text"><wa-icon name="check"></wa-icon> Locker Rooms</li>
+                        <li class="header-text"><wa-icon name="close"></wa-icon> Group Classes</li>
+                        <li class="header-text"><wa-icon name="close"></wa-icon> Personal Training</li>
+                    </ul>
+                  
+                </wa-card>
+                <wa-card class="pricing-card featured">
+                     <span class="featured-badge header-text">Most Popular</span>
+                    <h3 class="header-text">Pro</h3>
+                    <div class="price header-text"><sup class="header-text">$</sup>49<sub class="header-text">/mo</sub></div>
+                    <ul>
+                        <li class="header-text"><wa-icon name="check"></wa-icon> Full Gym Access</li>
+                        <li class="header-text"><wa-icon name="check"></wa-icon> Locker Rooms</li>
+                        <li class="header-text"><wa-icon name="check"></wa-icon> All Group Classes</li>
+                        <li class="header-text"><wa-icon name="close"></wa-icon> Personal Training</li>
+                    </ul>
+                  
+                </wa-card>
+                <wa-card class="pricing-card">
+                    <h3 class="header-text">Elite</h3>
+                    <div class="price"><sup class="header-text">$</sup>99<sub class="header-text">/mo</sub></div>
+                    <ul>
+                        <li class="header-text"><wa-icon name="check"></wa-icon> Full Gym Access</li>
+                        <li class="header-text"><wa-icon name="check"></wa-icon> Locker Rooms</li>
+                        <li class="header-text"><wa-icon name="check"></wa-icon> All Group Classes</li>
+                        <li class="header-text"><wa-icon name="check"></wa-icon> 4x Personal Training</li>
+                    </ul>
+                 
+                </wa-card>
+            </div>
+        </section>
+
+        <section id="contact" class="container">
+             <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>Have questions? We'd love to hear from you. Drop us a line and we'll get back to you as soon as possible.</p>
+                </div>
+                <div class="contact-form">
+                    <wa-input label="Your Name" placeholder="Enter your name"></wa-input>
+                    <wa-input type="email" label="Your Email" placeholder="Enter your email"></wa-input>
+                    <wa-textarea label="Message" placeholder="How can we help?"></wa-textarea>
+                      <button popovertarget="my-popover"> submit </button>
+                   
+                </div>
+                
+             </div>
+        </section>
+        
+<div id="my-popover" popover>
+  <p>Thank you !!! <kbd>esc</kbd> or click away to close me.</p>
+</div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <!-- Custom SVG Copyright Icon -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="copyright-icon">
+                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22ZM12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15Z" stroke="currentColor" stroke-width="2"/>
+          </svg>
+             2025 Forge Fitness. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
